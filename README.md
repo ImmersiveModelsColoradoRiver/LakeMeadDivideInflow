@@ -84,6 +84,7 @@ Over one or more years, participants consume, save, and trade water in the accou
 1. The **ReadMe-Directions** Worksheet also has these directions and describes all worksheets in the Workbook.
   
 ## Further Reading
+1. **[Draft Manuscript](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterConservationProgramAnalysis_v5.docx)** - Draft manuscript for the immersive model in Word format.
 1. Rosenberg, D. E. (2022a). "Adapt Lake Mead Releases to Inflow to Give Managers More Flexibility to Slow Reservoir Drawdown." Journal of Water Resources Planning and Management, 148(10), 02522006. https://doi.org/10.1061/(ASCE)WR.1943-5452.0001592.
 1. Rosenberg, D. E. (2022b). "Invest in Farm Water Conservation to Curtail Buy and Dry." Journal of Water Resources Planning and Management, 148(8), 01822001. https://doi.org/10.1061/(ASCE)WR.1943-5452.0001584.
 1. Rosenberg, D. E. (2024). "Lessons from immersive online collaborative modeling to discuss more adaptive reservoir operations." Journal of Water Resources Planning and Management, 150(7). https://doi.org/10.1061/JWRMD5.WRENG-5893.
@@ -97,7 +98,7 @@ David E. Rosenberg, Hadia Akbar, Anabelle Myers, Erik Porse (2025). "Immersive M
 1. **[LakeMeadWaterBankDivideInflow.xlsx](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterBankDivideInflow.xlsx)** - An Excel file with the Lake Mead Water Bank tool. Follow **Facillation Directions** (above) or open **ReadMe-Directions** Worksheet.
 1. **[ImmersiveModelLakeMeadDivideInflow-LetsStart.pdf](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/ImmersiveModelLakeMeadDivideInflow-LetsStart.pdf)** - A PDF file that shows how to start the activity (visual directions).
 1. **[Model Guide](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/ModelGuide/ModelGuide-LakeMeadWaterBank.md)** folder - Online help file that provides context and explanations for each spreadsheet row. In **Master** Worksheet, link to help in `Column N`.
-1. **[Draft Manuscript](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterConservationProgramAnalysis.docx)** - Draft manuscript for the immersive model in Word format.
+1. **[Draft Manuscript](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterConservationProgramAnalysis_v5.docx)** - Draft manuscript for the immersive model in Word format.
 1. **IRB** folder: Folder with approved Institutional Review Board documents - protocol, informed consent 1/2 page post it board, invite letters.
 1. **ModelGuide** folder: Folder with Word, pdf, and markdown versions of the model User's Guide.
 1. **Support-Old** folder: Older folders not presently used for this model.
