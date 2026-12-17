@@ -98,7 +98,7 @@ David E. Rosenberg, Hadia Akbar, Anabelle Myers, Erik Porse (2025). "Immersive M
 1. **[LakeMeadWaterBankDivideInflow.xlsx](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterBankDivideInflow.xlsx)** - An Excel file with the Lake Mead Water Bank tool. Follow **Facillation Directions** (above) or open **ReadMe-Directions** Worksheet.
 1. **[ImmersiveModelLakeMeadDivideInflow-LetsStart.pdf](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/ImmersiveModelLakeMeadDivideInflow-LetsStart.pdf)** - A PDF file that shows how to start the activity (visual directions).
 1. **[Model Guide](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/ModelGuide/ModelGuide-LakeMeadWaterBank.md)** folder - Online help file that provides context and explanations for each spreadsheet row. In **Master** Worksheet, link to help in `Column N`.
-1. **[Draft Manuscript](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterConservationProgram_v5.docx)** - Draft manuscript for the immersive model in Word format.
+1. **[LakeMeadWaterConservationProgram_v5.docx](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterConservationProgram_v5.docx)** - Draft manuscript for the immersive model in Word format.
 1. **IRB** folder: Folder with approved Institutional Review Board documents - protocol, informed consent 1/2 page post it board, invite letters.
 1. **ModelGuide** folder: Folder with Word, pdf, and markdown versions of the model User's Guide.
 1. **Support-Old** folder: Older folders not presently used for this model.
