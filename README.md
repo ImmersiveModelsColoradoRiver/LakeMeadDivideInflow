@@ -3,7 +3,7 @@
 ### [Lets Start (visual directions)](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/ImmersiveModelLakeMeadDivideInflow-LetsStart.pdf) (pdf file)
 ### [Model Guide](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/ModelGuide/ModelGuide-LakeMeadWaterBank.md) (Help file)
 ### [Model File](LakeMeadWaterBankDivideInflow.xlsx) (Excel)
-### [Draft Manuscript](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterConservationProgram.docx) (Microsoft WORD)
+### [Draft Manuscript](https://github.com/ImmersiveModelsColoradoRiver/LakeMeadDivideInflow/blob/main/LakeMeadWaterConservationProgram_v5.docx) (Microsoft WORD)
 
 ## Purpose														
 The purpose of this tool is to give users the opportunity to immerse in and
